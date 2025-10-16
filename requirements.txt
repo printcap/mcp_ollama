@@ -1,0 +1,7 @@
+fastmcp>=2.8.1
+httpx>=0.28.1
+langchain-ollama>=0.3.2
+loguru>=0.7.3
+mcp-use>=1.2.8
+mcp[cli]>=1.7.1
+mitmproxy==12.2.0
